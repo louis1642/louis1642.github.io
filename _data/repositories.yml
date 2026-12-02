@@ -16,6 +16,6 @@ github_repo_groups:
     description: Small tools I wrote because I needed them every day.
     repos:
       - louis1642/MATLAB_figures_scripts
-      - louis1642/pplane
+      - louis1642/FFmpegVideoWriter
       - louis1642/zotero-trackpad-navigation
       - louis1642/pycharm-gif-viewer-plugin
